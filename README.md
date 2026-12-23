@@ -8,7 +8,7 @@
 3. オリジナルの地図、街のイラスト、図鑑素材がある場合は images/ に追加し、record.image と record.alt を設定する。
 4. 公開ページと画像が表示されることを確認する。
 
-category は world / places / characters / creatures / skills / history / cemetery。id は一意で、title・body は必須。label、date、tags、image、alt は任意。
+category は world / timeline / places / characters / creatures / skills / history / cemetery。id は一意で、title・body は必須。label、date、tags、image、alt は任意。
 未発見スキル、習得条件、GM用計算式、キャラクター保存データ、Discordの非公開ログやID、秘密鍵は一切このリポジトリに置かない。
 
 ## 人物図鑑
@@ -16,3 +16,6 @@ category は world / places / characters / creatures / skills / history / cemete
 
 ## 墓地
 死亡したキャラクターは復活・NPC化せず、死亡確定後の公開可能な物語を墓地（cemetery）に記録する。既存の人物図鑑の記録は同じIDで墓地へ移し、名前と冒険の記録を残す。プレイヤーの個人情報は掲載しない。
+
+## 接紀と年表
+接紀（ショウキ）、英名 Graft Era（GE）。グラフト着任を祝った接紀0年10月末から始まる暦。初期の公開日付は接紀0年12月23日。セッションを遊んだ現実の日付に対応させ、公開記録を更新する際に calendar.current（year, month, day）を設定する。年表は明かされた歴史だけを古い順に追加する。正確な日付が不明な出来事は時期不明のまま記載する。
